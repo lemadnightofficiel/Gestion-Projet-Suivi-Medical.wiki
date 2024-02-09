@@ -20,7 +20,7 @@ Pour ce projet, nous avons utiliser une base de donnée a l'aide de SQLite.
 
 Cette database est composer de 2 table: Users et Medicalinfo en suivant le shema ci dessous:
 
-![alt text](/static/images/database_schema.png)
+![database_schema](https://github.com/lemadnightofficiel/Gestion-Projet-Suivi-Medical/assets/60010325/62f91e3c-f268-4850-8661-2a5c5fea2962)
 
 Pour y acceder, on utilise le module sqlite3 dans python.
 
